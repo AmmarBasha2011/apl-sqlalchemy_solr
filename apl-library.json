@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_solr",
+  "package": "sqlalchemy-solr",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_solr للغة APL",
+  "description": "مكتبة sqlalchemy_solr للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_solr.",
+  "entry": "sqlalchemy_solr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy-solr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_solr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_solr"
+}
