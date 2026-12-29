@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة sqlalchemy_solr للغة APL
 
 مكتبة sqlalchemy_solr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_solr`.
